@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{316DBE9D-D4FC-4D58-AFDE-C59F82D53E19}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="practica" ID="{316DBE9D-D4FC-4D58-AFDE-C59F82D53E19}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchContainer Name="Truenos" ID="{43EE4463-09AB-4A24-8B2C-0C8AA3245C6B}" ShortID="817476312">
+					<PropertyList>
+						<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Cerca" ID="{73F9FEC0-F4FE-466F-BA35-DD937FE7FABF}" WorkUnitID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Distancias" ID="{A8B904CC-8C73-453B-B144-1B7BF20F574A}" WorkUnitID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="lejano" ID="{B6097141-11A9-4500-910F-B9ECCDE39B7E}" ShortID="267364446">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{1BDFAA4C-4C32-4479-B3F4-796F6AFBBF7D}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{1BDFAA4C-4C32-4479-B3F4-796F6AFBBF7D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="cercano" ID="{874D2DDF-46A2-4665-B6EF-1114C690D5B0}" ShortID="372154690">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{0A15AFCE-A5A2-4849-95A5-F6423F9809B1}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{0A15AFCE-A5A2-4849-95A5-F6423F9809B1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="lejano" ID="{B6097141-11A9-4500-910F-B9ECCDE39B7E}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="cercano" ID="{874D2DDF-46A2-4665-B6EF-1114C690D5B0}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="lejos" ID="{0A4E5D39-73B6-47DA-821E-B999CCAB43B1}"/>
+								<ItemList>
+									<ItemRef Name="lejano" ID="{B6097141-11A9-4500-910F-B9ECCDE39B7E}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Cerca" ID="{73F9FEC0-F4FE-466F-BA35-DD937FE7FABF}"/>
+								<ItemList>
+									<ItemRef Name="cercano" ID="{874D2DDF-46A2-4665-B6EF-1114C690D5B0}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+				<BlendContainer Name="Truenos2" ID="{063CFF70-7D03-45FF-8875-9AA185EC9305}" ShortID="214873970">
+					<PropertyList>
+						<Property Name="BlendBehavior" Type="int16" Value="1"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="lejano" ID="{F606BD4A-23B9-4AAB-80A7-9C6E4A72653E}" ShortID="971510748">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{EA7368C7-0D31-45E6-BAAA-E4DDEB3FF403}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{EA7368C7-0D31-45E6-BAAA-E4DDEB3FF403}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="cercano" ID="{37805AA2-63C0-42B2-878E-52977E4DC448}" ShortID="901811990">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{EFC52038-3043-4149-B603-6F88F1DC4480}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{EFC52038-3043-4149-B603-6F88F1DC4480}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<BlendTrackList>
+						<BlendTrack Name="New Blend Track" ID="{32F66855-22E7-48F9-8F31-A659CC0B8870}" ShortID="378900437">
+							<PropertyList>
+								<Property Name="EnableCrossFading" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="LayerCrossFadeControlInput">
+									<ObjectRef Name="Distancia" ID="{5CC2E25A-74FE-4CB2-B473-7FDA1A7DC50B}" WorkUnitID="{6220EC55-15FB-4D12-932A-BB7FB6679980}"/>
+								</Reference>
+							</ReferenceList>
+							<BlendTrackAssocList>
+								<BlendTrackAssoc>
+									<ItemRef Name="cercano" ID="{37805AA2-63C0-42B2-878E-52977E4DC448}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>0</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>1140.41514041514</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+								<BlendTrackAssoc>
+									<ItemRef Name="lejano" ID="{F606BD4A-23B9-4AAB-80A7-9C6E4A72653E}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>884.004884004884</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>5000</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+							</BlendTrackAssocList>
+						</BlendTrack>
+						<BlendTrack Name="New Blend Track_01" ID="{DC86F9E3-0A76-44E7-BA7A-2FF7D9419C6E}" ShortID="536236022"/>
+					</BlendTrackList>
+				</BlendContainer>
+				<BlendContainer Name="truenoNocortado" ID="{698365CD-49A9-421A-BDCD-DC97B2BF38C2}" ShortID="562876808">
+					<PropertyList>
+						<Property Name="BlendBehavior" Type="int16" Value="1"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="cercano" ID="{452C2B49-947F-4867-85F4-50A0F85DE5BB}" ShortID="406538289">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{E59AB6F9-84DF-45DD-920B-F4CEE7BC1E8D}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{E59AB6F9-84DF-45DD-920B-F4CEE7BC1E8D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="lejano" ID="{D8CD9E22-6D5F-4B28-B5A4-DA922B12924E}" ShortID="336774068">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{AFD4AA15-CEEC-4B80-A0CF-1250BF48B4E5}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{AFD4AA15-CEEC-4B80-A0CF-1250BF48B4E5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="ColtShoot" ID="{311BE790-15B4-4CEE-889D-02481739C954}" ShortID="952113125">
+							<PropertyList>
+								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{5E7FF5BD-A8FC-4A3D-AAB7-6D3FCF827AE9}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="2"/>
+													<Property Name="Min" Type="Real64" Value="-2"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+								<Property Name="Weight" Type="Real64">
+									<ValueList>
+										<Value>10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="RevolverShot" ID="{6BFE6F08-1A2B-4911-A45C-743BAFF345B4}" ShortID="444380957">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>8</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="RevolverShot" ID="{90F68337-3509-469F-BD6A-C530A251FF18}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.272324791238272"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.673645536220989"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>RevolverShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="800975963"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="RevolverShot" ID="{90F68337-3509-469F-BD6A-C530A251FF18}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Playlist">
+									<Reference>
+										<ObjectRef Name="RevolverShot" ID="{6BFE6F08-1A2B-4911-A45C-743BAFF345B4}" WorkUnitID="{316DBE9D-D4FC-4D58-AFDE-C59F82D53E19}"/>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<BlendTrackList>
+						<BlendTrack Name="New Blend Track" ID="{AF7520AB-7A2D-4E21-B297-379E9FE060A4}" ShortID="884319614">
+							<PropertyList>
+								<Property Name="EnableCrossFading" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="LayerCrossFadeControlInput">
+									<ObjectRef Name="intensity" ID="{66079E5C-42E4-4791-B713-0E4DF10E53AC}" WorkUnitID="{6220EC55-15FB-4D12-932A-BB7FB6679980}"/>
+								</Reference>
+							</ReferenceList>
+							<BlendTrackAssocList>
+								<BlendTrackAssoc>
+									<ItemRef Name="lejano" ID="{D8CD9E22-6D5F-4B28-B5A4-DA922B12924E}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>0</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>50</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+								<BlendTrackAssoc>
+									<ItemRef Name="cercano" ID="{452C2B49-947F-4867-85F4-50A0F85DE5BB}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>49.99975</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>100</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+							</BlendTrackAssocList>
+						</BlendTrack>
+						<BlendTrack Name="New Blend Track_01" ID="{880BA588-FEAE-45C8-86F5-5DEE766B72C3}" ShortID="772656673">
+							<ReferenceList>
+								<Reference Name="LayerCrossFadeControlInput">
+									<ObjectRef Name="intensity" ID="{66079E5C-42E4-4791-B713-0E4DF10E53AC}" WorkUnitID="{6220EC55-15FB-4D12-932A-BB7FB6679980}"/>
+								</Reference>
+							</ReferenceList>
+							<BlendTrackAssocList>
+								<BlendTrackAssoc>
+									<ItemRef Name="ColtShoot" ID="{311BE790-15B4-4CEE-889D-02481739C954}"/>
+									<CrossfadingInfo>
+										<LeftEdgePos>50</LeftEdgePos>
+										<LeftFadingMode>Automatic</LeftFadingMode>
+										<RightEdgePos>100</RightEdgePos>
+										<RightFadingMode>Automatic</RightFadingMode>
+									</CrossfadingInfo>
+								</BlendTrackAssoc>
+							</BlendTrackAssocList>
+						</BlendTrack>
+					</BlendTrackList>
+				</BlendContainer>
+				<SwitchContainer Name="New Switch Container" ID="{A32128C5-F218-434E-8C1A-CF507AC74115}" ShortID="767291168">
+					<PropertyList>
+						<Property Name="SwitchBehavior" Type="int16" Value="1"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Active" ID="{9B3C1598-8182-4253-A414-B959D2A01893}" WorkUnitID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="practica" ID="{C5F8949F-A667-4DA1-AD26-B5D2F9936355}" WorkUnitID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="cercano" ID="{A4125B4C-C9FD-40B9-9060-9FEF5D2B1244}" ShortID="130347826">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{9E4C8D50-8FBF-48BB-8123-53DBA5C45DF7}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{9E4C8D50-8FBF-48BB-8123-53DBA5C45DF7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="lejano" ID="{4BC577EE-0F37-47F1-8CA0-E5733C9530C6}" ShortID="913135744">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="2_DynamicDesertWind" ID="{CBFB40AB-1883-4302-80F6-DC59E1635442}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="41.8161991295575"/>
+										<Property Name="LoopEnd" Type="Real64" Value="58.0481158148213"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="39.2568934970502"/>
+										<Property Name="TrimEnd" Type="Real64" Value="62.0615707430156"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>2_DynamicDesertWind.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="564481911"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="2_DynamicDesertWind" ID="{CBFB40AB-1883-4302-80F6-DC59E1635442}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="New Sequence Container" ID="{5490D440-B71D-4BCD-9818-55DDCFC86959}" ShortID="940615530">
+							<PropertyList>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="RevolverShot" ID="{A95057D8-B901-42B2-9466-4D209C5F6B2D}" ShortID="371832286">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>8</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{18F83AE9-E239-47DF-837D-0C0CFCA5E901}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{D164CB1D-BB4C-475D-B4B3-30F6E7CC1240}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="RevolverShot" ID="{C93933D4-102B-4665-8A9F-9AEAA8574857}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.272324791238272"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.673645536220989"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>RevolverShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="715528672"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="RevolverShot" ID="{C93933D4-102B-4665-8A9F-9AEAA8574857}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Playlist">
+									<Reference>
+										<ObjectRef Name="RevolverShot" ID="{A95057D8-B901-42B2-9466-4D209C5F6B2D}" WorkUnitID="{316DBE9D-D4FC-4D58-AFDE-C59F82D53E19}"/>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="New Sequence Container" ID="{5490D440-B71D-4BCD-9818-55DDCFC86959}"/>
+								<PropertyList>
+									<Property Name="ContinuePlay" Type="bool" Value="True"/>
+								</PropertyList>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="cercano" ID="{A4125B4C-C9FD-40B9-9060-9FEF5D2B1244}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="lejano" ID="{4BC577EE-0F37-47F1-8CA0-E5733C9530C6}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Active" ID="{9B3C1598-8182-4253-A414-B959D2A01893}"/>
+								<ItemList>
+									<ItemRef Name="New Sequence Container" ID="{5490D440-B71D-4BCD-9818-55DDCFC86959}"/>
+									<ItemRef Name="lejano" ID="{4BC577EE-0F37-47F1-8CA0-E5733C9530C6}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Inactive" ID="{2E70859B-9295-442E-9267-59F0EAB62225}"/>
+								<ItemList>
+									<ItemRef Name="cercano" ID="{A4125B4C-C9FD-40B9-9060-9FEF5D2B1244}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

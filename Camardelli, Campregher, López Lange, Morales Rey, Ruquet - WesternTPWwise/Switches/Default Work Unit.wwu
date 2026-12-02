@@ -1,6 +1,82 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}" SchemaVersion="119">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{9BDCB2FC-0A20-47A9-9BDD-4761C255B140}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Distancias" ID="{A8B904CC-8C73-453B-B144-1B7BF20F574A}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="Cerca" ID="{73F9FEC0-F4FE-466F-BA35-DD937FE7FABF}"/>
+						<Switch Name="lejos" ID="{0A4E5D39-73B6-47DA-821E-B999CCAB43B1}"/>
+					</ChildrenList>
+					<SwitchOnRTPC>
+						<GameParameterRef Name="Distancia" ID="{5CC2E25A-74FE-4CB2-B473-7FDA1A7DC50B}"/>
+						<Curve Name="" ID="{980B0F0F-1DC4-4640-A9AC-8FD51CAAFEB9}">
+							<PropertyList>
+								<Property Name="Flags" Type="int32" Value="65537"/>
+							</PropertyList>
+							<PointList>
+								<Point>
+									<XPos>0</XPos>
+									<YPos>1</YPos>
+									<Flags>5</Flags>
+								</Point>
+								<Point>
+									<XPos>1000</XPos>
+									<YPos>2</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>5000</XPos>
+									<YPos>2</YPos>
+									<Flags>37</Flags>
+								</Point>
+							</PointList>
+						</Curve>
+					</SwitchOnRTPC>
+				</SwitchGroup>
+				<SwitchGroup Name="practica" ID="{C5F8949F-A667-4DA1-AD26-B5D2F9936355}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="Active" ID="{9B3C1598-8182-4253-A414-B959D2A01893}"/>
+						<Switch Name="Inactive" ID="{2E70859B-9295-442E-9267-59F0EAB62225}"/>
+					</ChildrenList>
+					<SwitchOnRTPC>
+						<GameParameterRef Name="intensity" ID="{66079E5C-42E4-4791-B713-0E4DF10E53AC}"/>
+						<Curve Name="" ID="{83E33935-15CE-4DFF-8C86-B9E8DAB9F5A1}">
+							<PropertyList>
+								<Property Name="Flags" Type="int32" Value="65537"/>
+							</PropertyList>
+							<PointList>
+								<Point>
+									<XPos>0</XPos>
+									<YPos>2</YPos>
+									<Flags>5</Flags>
+								</Point>
+								<Point>
+									<XPos>49.999</XPos>
+									<YPos>1</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>50</XPos>
+									<YPos>1</YPos>
+									<Flags>0</Flags>
+								</Point>
+								<Point>
+									<XPos>100</XPos>
+									<YPos>1</YPos>
+									<Flags>37</Flags>
+								</Point>
+							</PointList>
+						</Curve>
+					</SwitchOnRTPC>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>

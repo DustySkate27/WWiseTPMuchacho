@@ -15,6 +15,7 @@
 					<ChildrenList>
 						<RandomSequenceContainer Name="Arena_Pasos" ID="{776D0324-431D-4B78-A1BF-2C93419AD75E}" ShortID="931776723">
 							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
 								<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>

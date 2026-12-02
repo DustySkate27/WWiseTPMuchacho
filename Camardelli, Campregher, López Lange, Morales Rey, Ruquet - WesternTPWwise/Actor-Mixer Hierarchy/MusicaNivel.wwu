@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B598E469-CDEE-4CF6-B99C-790DFF2B9705}" SchemaVersion="119" RootDocumentID="{D83BDF34-32BD-488F-9317-68E68FE5423F}" ParentDocumentID="{D83BDF34-32BD-488F-9317-68E68FE5423F}">
+	<AudioObjects>
+		<WorkUnit Name="MusicaNivel" ID="{B598E469-CDEE-4CF6-B99C-790DFF2B9705}" OwnerID="{D83BDF34-32BD-488F-9317-68E68FE5423F}" PersistMode="Nested"/>
+	</AudioObjects>
+</WwiseDocument>
